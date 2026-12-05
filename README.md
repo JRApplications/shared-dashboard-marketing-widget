@@ -22,7 +22,7 @@ Embed it in another page with an iframe:
 ></iframe>
 ```
 
-Cloudflare Pages uses `public/_redirects` to serve the app shell for widget paths on direct visits and refreshes. Add further widget paths in `src/App.tsx` and render their components there.
+Cloudflare's single-page-app fallback serves the app shell for widget paths on direct visits and refreshes. Avoid adding a catch-all `public/_redirects` rule, which conflicts with that fallback. Add further widget paths in `src/App.tsx` and render their components there.
 
 ## Local development
 
