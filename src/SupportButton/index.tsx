@@ -6,7 +6,7 @@ export default function SupportButton() {
 
     return (
         <>
-            {/* <Button
+            <Button
                 skin="primary"
                 label="Support"
                 onClick={() => setIsSupportModalOpen(true)}
@@ -42,7 +42,7 @@ export default function SupportButton() {
                         </Box>
                     }
                 />
-            </Modal> */}
+            </Modal>
         </>
     )
 }
