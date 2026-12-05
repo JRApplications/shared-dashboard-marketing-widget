@@ -91,10 +91,8 @@ export default function MarketingCards() {
             key={creative?.title ?? index}
             width="950px"
             boxSizing="border-box"
-            paddingLeft={0.5}
           >
-            <Card stretchVertically>
-             
+            <Card stretchVertically showShadow={false}>
                 <MarketingLayout
                   title={creative?.title}
                   size="medium"

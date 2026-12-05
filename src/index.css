@@ -9,5 +9,7 @@ body,
 }
 
 body {
+  padding: 20px;
+  box-sizing: border-box;
   overflow-x: hidden;
 }
